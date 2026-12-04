@@ -155,9 +155,11 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin
 @media (max-width:40rem){
   .top{display:none}
   .hero .wrap{min-height:0}
-  .intro{grid-template-columns:1fr;padding-top:0;row-gap:2rem}
+  /* phones: the whole first screen centres on one axis */
+  .intro{grid-template-columns:1fr;padding-top:0;row-gap:2rem;justify-items:center;text-align:center}
   .photo{width:min(62%,15rem)}
-  .actions{flex-direction:column;align-items:flex-start;gap:1.25rem}
+  .claim{margin-inline:auto}
+  .actions{flex-direction:column;align-items:center;gap:1.25rem}
   .job{grid-template-columns:1fr}
   .job time{grid-column:1;grid-row:auto;padding-top:.25rem}
 }
