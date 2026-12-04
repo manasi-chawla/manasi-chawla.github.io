@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manasi Chawla · Business Development</title>
+<meta name="description" content="Manasi Chawla, Business Development Manager in Delhi NCR. Opportunity screening, pitches, proposals and client engagement.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Manasi Chawla · Business Development">
+<meta property="og:description" content="I help companies win work. For the past three years, that’s meant government tenders, from the first notice to the final submission.">
+<meta property="og:url" content="https://manasi-chawla.github.io/">
+<meta property="og:image" content="https://manasi-chawla.github.io/img/manasi.jpg">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0d3a3b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+
+:root{
+  /* light */
+  --bg:#f3f3f0;
+  --ink:#121a1b;
+  --muted:#556060;
+  --rule:rgb(18 26 27 / .14);
+  --rule-strong:#121a1b;
+  --year:#0d3a3b;
+  /* the petrol band is the same in both themes */
+  --petrol:#0d3a3b;
+  --on-petrol:#f3f3f0;
+  --mist:#9ccbc2;
+  --sun:#e3a857;
+  --pad:clamp(1.25rem,5vw,5rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:light dark;
+  font-family:"Schibsted Grotesk",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0c1617;
+    --ink:#e6ebe8;
+    --muted:#9aaba7;
+    --rule:rgb(230 235 232 / .14);
+    --rule-strong:rgb(230 235 232 / .55);
+    --year:#9ccbc2;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--muted) var(--bg);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:var(--sun);color:#121a1b}
+a{color:inherit;text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.28em;transition:text-decoration-color .3s var(--ease),color .3s var(--ease)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:4px;border-radius:2px}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:500;text-wrap:balance}
+ul,ol{list-style:none}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:10;background:var(--sun);color:#121a1b;padding:.5rem 1rem;border-radius:3px;text-decoration:none;font-weight:600}
+.skip:focus{top:1rem}
+.wrap{padding-inline:var(--pad);max-width:96rem;margin-inline:auto}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--petrol);color:var(--on-petrol)}
+.hero .wrap{padding-block:clamp(1.5rem,3vw,2.5rem) clamp(3.5rem,8vw,7rem);min-height:min(100svh,64rem);display:flex;flex-direction:column}
+.top{display:flex;justify-content:flex-end;font-size:.95rem}
+.top ul{display:flex;gap:clamp(1rem,2.5vw,2rem)}
+.top a{color:var(--mist);text-decoration-color:transparent}
+.top a:hover{color:var(--on-petrol);text-decoration-color:currentColor}
+.intro{
+  /* photo and text centred as one unit, so the space either side is equal */
+  display:grid;grid-template-columns:clamp(12rem,26vw,22rem) auto;
+  width:fit-content;max-width:100%;margin-inline:auto;
+  column-gap:clamp(2rem,5vw,4.5rem);align-items:stretch;margin-block:auto;padding-top:clamp(3rem,6vw,4rem);
+}
+/* the text block spans the photo exactly: name on its top edge, actions on its bottom edge */
+.id{display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.photo{width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:3px}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+h1{font-size:clamp(2.75rem,5.4vw,5rem);line-height:.9;letter-spacing:-.04em;margin-top:-.06em}
+.role{margin-top:1.25rem;font-size:clamp(1.05rem,1.4vw,1.25rem);color:var(--mist)}
+.claim{font-size:clamp(1.2rem,1.9vw,1.6rem);line-height:1.35;letter-spacing:-.01em;max-width:32ch}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem}
+.links{display:flex;gap:2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.75rem;padding:1rem 1.5rem;border-radius:999px;
+  background:var(--on-petrol);color:var(--petrol);font-weight:600;text-decoration:none;
+  transition:background-color .35s var(--ease),color .35s var(--ease);
+}
+.btn svg{width:1rem;height:1rem;transition:transform .45s var(--ease)}
+.btn:hover{background:var(--sun);color:#121a1b}
+.btn:hover svg{transform:translateX(4px)}
+.text-link{font-weight:500;text-decoration-color:color-mix(in srgb,var(--on-petrol) 40%,transparent)}
+.text-link:hover{text-decoration-color:currentColor}
+
+/* ---------- Statement ---------- */
+.statement{padding-block:clamp(5rem,11vw,10rem) 0}
+.statement p{font-size:clamp(1.4rem,2.5vw,2.2rem);line-height:1.32;letter-spacing:-.02em;max-width:42ch}
+.statement strong{font-weight:600}
+
+/* ---------- Sections ---------- */
+.section{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(2rem,5vw,5rem);padding-block:clamp(5rem,11vw,10rem) 0}
+.section > header{grid-column:1}
+.section > .body{grid-column:2;min-width:0}
+h2{font-size:clamp(2.1rem,3.8vw,3.4rem);line-height:1.05;letter-spacing:-.035em}
+h3{font-size:1.3rem;line-height:1.3;letter-spacing:-.01em;font-weight:600}
+.job li,.cols li,.also span,.edu span{color:var(--muted)}
+
+/* experience: the sticky year is the signature moment */
+.year{position:sticky;top:clamp(2rem,6vh,4rem);margin-top:2.5rem;height:1.05em;overflow:hidden;font-size:clamp(4rem,7vw,6rem);line-height:1;letter-spacing:-.045em;color:var(--year);font-variant-numeric:tabular-nums}
+.year span{display:block;transition:transform .7s var(--ease),opacity .5s var(--ease)}
+.year span.out{transform:translateY(-100%);opacity:0}
+.year span.in{transform:translateY(100%);opacity:0}
+.jobs{border-bottom:1px solid var(--rule)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:2rem;padding-block:clamp(1.75rem,3.5vw,2.75rem);border-top:1px solid var(--rule)}
+.job:first-child{border-top-color:var(--rule-strong)}
+.job h3{font-size:clamp(1.35rem,2vw,1.7rem);font-weight:500;letter-spacing:-.02em}
+.job .what{margin-top:.25rem}
+.job time{grid-column:2;grid-row:1;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:.5rem;font-size:.95rem}
+.job ul{grid-column:1 / -1;margin-top:1rem;display:grid;gap:.5rem;max-width:68ch}
+.job li{padding-left:1.25rem;position:relative}
+.job li::before{content:"";position:absolute;left:0;top:.78em;width:.5rem;height:1px;background:currentColor}
+
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2rem,4vw,3.5rem)}
+.cols > div{border-top:1px solid var(--rule-strong);padding-top:1.25rem}
+.cols ul{margin-top:1rem;display:grid;gap:.5rem}
+.edu{margin-top:clamp(3rem,6vw,4.5rem);border-top:1px solid var(--rule-strong);padding-top:1.25rem}
+.edu p{margin-top:.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem}
+
+.treks li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid var(--rule);padding-block:clamp(1rem,2vw,1.4rem)}
+.treks li:first-child{border-top-color:var(--rule-strong)}
+.treks b{font-weight:500;font-size:clamp(1.6rem,3.4vw,2.8rem);letter-spacing:-.03em;line-height:1.1}
+.treks span{color:var(--muted);font-variant-numeric:tabular-nums}
+.lede{color:var(--muted);margin-top:1.25rem;max-width:30ch}
+.also{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.also b{display:block;font-weight:600}
+
+/* ---------- Contact ---------- */
+.contact{background:var(--petrol);color:var(--on-petrol);margin-top:clamp(6rem,12vw,11rem)}
+.contact .wrap{padding-block:clamp(5rem,10vw,9rem) clamp(2rem,4vw,3rem)}
+.contact h2{font-size:clamp(3rem,8vw,6rem);letter-spacing:-.045em;line-height:.95}
+.contact p{color:var(--mist);margin-top:1.5rem;max-width:40ch;font-size:1.15rem}
+.mail{display:inline-block;margin-top:clamp(2rem,4vw,3rem);font-size:clamp(1.5rem,4vw,3rem);letter-spacing:-.025em;line-height:1.3;overflow-wrap:anywhere;text-decoration-thickness:2px;text-decoration-color:var(--sun)}
+.mail:hover{color:var(--sun)}
+.contact .links{margin-top:2rem}
+footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:clamp(5rem,9vw,8rem);padding-top:1.5rem;border-top:1px solid color-mix(in srgb,var(--on-petrol) 18%,transparent);color:var(--mist);font-size:.9rem}
+
+/* ---------- Narrow ---------- */
+@media (max-width:62rem){
+  .section{grid-template-columns:1fr;row-gap:2rem}
+  .section > .body{grid-column:1}
+  .year{display:none}
+  .cols,.also{grid-template-columns:1fr}
+}
+@media (max-width:40rem){
+  .top{display:none}
+  .hero .wrap{min-height:0}
+  .intro{grid-template-columns:1fr;padding-top:0;row-gap:2rem}
+  .photo{width:min(62%,15rem)}
+  .actions{flex-direction:column;align-items:flex-start;gap:1.25rem}
+  .job{grid-template-columns:1fr}
+  .job time{grid-column:1;grid-row:auto;padding-top:.25rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" aria-label="On this page">
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="intro">
+      <figure class="photo">
+        <img src="img/manasi.jpg" width="901" height="1160" alt="Portrait of Manasi Chawla, smiling, outdoors in sunlight">
+      </figure>
+      <div class="id">
+        <div>
+          <h1>Manasi Chawla</h1>
+          <p class="role">Business Development Manager · Delhi NCR</p>
+        </div>
+        <p class="claim">I help companies win work. For the past three years, that’s meant government tenders, from the first notice to the final submission.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:manasi.chwl@gmail.com">Email me <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <span class="links">
+            <a class="text-link" href="https://www.linkedin.com/in/manasi-chawla-33a206247" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="text-link" href="Manasi-Chawla-Resume.pdf" download="Manasi Chawla Resume.pdf">Download CV</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="statement" aria-label="About">
+    <p>Today I prepare and finalise bids for <strong>NHAI, MoRTH and Railway PGMS</strong> tenders, including pursuits for Northern and North Western Railway. Before that I screened government and enterprise tenders and made the go/no-go calls, and at <strong>NITI Aayog</strong> I wrote a policy paper on Canadian superannuation funds investing in India. The discipline carries to any sector.</p>
+  </section>
+
+  <section id="experience" class="section" aria-labelledby="exp-h">
+    <header>
+      <h2 id="exp-h">Experience</h2>
+      <p class="year" aria-hidden="true"><span>2026</span></p>
+    </header>
+    <div class="body">
+      <ol class="jobs">
+        <li class="job" data-year="2026">
+          <div>
+            <h3>Ayoleeza Consultants</h3>
+            <p class="what">Business Development Manager · Delhi NCR</p>
+          </div>
+          <time>Aug 2026 – Present</time>
+          <ul>
+            <li>Prepare and finalise bids for live NHAI, MoRTH and Railway PGMS tenders against fixed submission deadlines.</li>
+            <li>Work directly on Railway PGMS pursuits for Northern Railway and North Western Railway.</li>
+            <li>Finalise key-personnel CVs and technical submissions against RFP eligibility and evaluation criteria.</li>
+          </ul>
+        </li>
+        <li class="job" data-year="2026">
+          <div>
+            <h3>CBSL</h3>
+            <p class="what">South Zone Coordinator, national digitisation project · Delhi</p>
+          </div>
+          <time>Jun – Aug 2026</time>
+          <ul>
+            <li>Coordinated digitisation work across the Gyan Bharatam centres in the South Zone.</li>
+            <li>Handled manuscript editing and pagination for the project.</li>
+          </ul>
+        </li>
+        <li class="job" data-year="2025">
+          <div>
+            <h3>NITI Aayog</h3>
+            <p class="what">Intern · Delhi</p>
+          </div>
+          <time>Jul – Aug 2025</time>
+          <ul>
+            <li>Wrote a policy paper on Canadian superannuation funds and their potential to invest in India.</li>
+            <li>Analysed the funds’ history, structure, global footprint and sector strengths; identified promising Indian sectors and recommended ways to ease investment channels.</li>
+          </ul>
+        </li>
+        <li class="job" data-year="2023">
+          <div>
+            <h3>Cygnus Information Solutions</h3>
+            <p class="what">Business Development Executive · Mumbai</p>
+          </div>
+          <time>Feb 2023 – Jun 2025</time>
+          <ul>
+            <li>Identified, evaluated and tracked government and enterprise tenders across procurement portals, making go/no-go calls against company capabilities.</li>
+            <li>Coordinated bid preparation end to end: eligibility, documentation, costing support and on-time submission.</li>
+          </ul>
+        </li>
+        <li class="job" data-year="2022">
+          <div>
+            <h3>AIESEC</h3>
+            <p class="what">Outgoing Global Volunteer · Mumbai</p>
+          </div>
+          <time>Aug 2022 – Jan 2023</time>
+          <ul>
+            <li>Worked abroad as a global volunteer, building cross-cultural communication skills.</li>
+            <li>Led creative direction as Creative Head of the organising committee for a local conference.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="section" aria-labelledby="skills-h">
+    <header><h2 id="skills-h">Skills and education</h2></header>
+    <div class="body">
+      <div class="cols">
+        <div>
+          <h3>Business development</h3>
+          <ul>
+            <li>Opportunity identification and tracking</li>
+            <li>Go/no-go screening</li>
+            <li>Bid and proposal preparation</li>
+            <li>Eligibility and compliance</li>
+            <li>Key-personnel CVs</li>
+            <li>Costing support</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Communication</h3>
+          <ul>
+            <li>Client and stakeholder presentations</li>
+            <li>Clear business writing</li>
+            <li>Cross-cultural teamwork</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Tools and languages</h3>
+          <ul>
+            <li>Excel, Google Sheets, PowerPoint</li>
+            <li>Government e-procurement portals</li>
+            <li>English, fluent</li>
+            <li>Hindi, native</li>
+            <li>Korean, conversational</li>
+          </ul>
+        </div>
+      </div>
+      <div class="edu">
+        <h3>Education</h3>
+        <p>Sophia College for Women, Mumbai <span>Bachelor’s in Economics · 2021 – 2024</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="outside" class="section" aria-labelledby="outside-h">
+    <header>
+      <h2 id="outside-h">Outside work</h2>
+      <p class="lede">A Himalayan trek every year, and a long habit of performing.</p>
+    </header>
+    <div class="body">
+      <ul class="treks">
+        <li><b>Roopkund</b><span>2024</span></li>
+        <li><b>Rupin Pass</b><span>2025</span></li>
+        <li><b>Pindari Zero Point</b><span>2026</span></li>
+      </ul>
+      <ul class="also">
+        <li><b>Bharatanatyam</b><span>Six years of training, Madhyama Pratham</span></li>
+        <li><b>Ganjeera</b><span>Two years on the South Indian frame drum</span></li>
+        <li><b>Table tennis</b><span>Mumbai University Inter-Collegiate Tournament, 2023</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<section id="contact" class="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Let’s talk</h2>
+    <p>I’m looking for my next business development role. Email is the quickest way to reach me.</p>
+    <a class="mail" href="mailto:manasi.chwl@gmail.com">manasi.chwl@gmail.com</a>
+    <div class="links">
+      <a class="text-link" href="https://www.linkedin.com/in/manasi-chawla-33a206247" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="text-link" href="Manasi-Chawla-Resume.pdf" download="Manasi Chawla Resume.pdf">Download CV</a>
+    </div>
+    <footer>
+      <span>© 2026 Manasi Chawla</span>
+      <span>Delhi NCR</span>
+    </footer>
+  </div>
+</section>
+
+<script>
+// Sticky year in Experience follows the role in view.
+(() => {
+  const box = document.querySelector('.year');
+  if (!box || !('IntersectionObserver' in window)) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current = box.textContent.trim();
+  const show = (y) => {
+    if (y === current) return;
+    current = y;
+    const old = box.querySelector('span:not(.out)');
+    if (reduce) { old.textContent = y; return; }
+    const next = document.createElement('span');
+    next.textContent = y; next.className = 'in';
+    old.style.position = 'absolute';
+    box.appendChild(next);
+    void next.offsetWidth; // commit the start position so the year rolls instead of popping
+    old.className = 'out'; next.className = '';
+    setTimeout(() => old.remove(), 700);
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) show(e.target.dataset.year); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('.job[data-year]').forEach((j) => io.observe(j));
+})();
+</script>
+</body>
+</html>
